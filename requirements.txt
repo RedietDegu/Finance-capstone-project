@@ -1,0 +1,15 @@
+# Runtime
+numpy==2.3.3
+pandas==2.3.2
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.6
+seaborn==0.13.2
+shap==0.50.0
+
+# App
+streamlit==1.49.1
+
+# Dev / quality
+pytest==8.4.2
+ruff==0.13.0
